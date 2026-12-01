@@ -1,0 +1,11 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendar File Checkup//Synthetic example//EN
+BEGIN:VEVENT
+UID:synthetic-event@example.invalid
+DTSTAMP:20260101T120000Z
+DTSTART:20261203T090000
+SUMMARY:Fictional volunteer meetup
+END:VEVENT
+END:VCALENDAR
+

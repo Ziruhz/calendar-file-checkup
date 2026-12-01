@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "calendar-file-checkup"
+version = "0.1.0"
+description = "Read-only local calendar review with privacy-conscious reports"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+dependencies = ["icalendar>=6.3.2,<7"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+]
+
+[project.scripts]
+calendar-file-checkup = "calendar_file_checkup:main"
+
+[project.urls]
+Repository = "https://github.com/Ziruhz/calendar-file-checkup"
+Issues = "https://github.com/Ziruhz/calendar-file-checkup/issues"
+
+[tool.setuptools]
+py-modules = ["calendar_file_checkup"]
